@@ -18,7 +18,7 @@ count-code 默认优先调用 `cloc --json` 获取成熟可靠的统计结果，
 从源码安装：
 
 ```powershell
-git clone https://github.com/Marcovnikov-Song/count-code.git
+git clone https://github.com/Markovnikov-Song/count-code.git
 cd count-code
 python -m pip install -e .
 ```

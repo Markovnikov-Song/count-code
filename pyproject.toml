@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [
-  { name = "Marcovnikov-Song", email = "41100561@qq.com" },
+  { name = "Markovnikov-Song", email = "41100561@qq.com" },
 ]
 keywords = ["cloc", "code-analysis", "lines-of-code", "visualization", "cli"]
 classifiers = [
@@ -26,9 +26,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Marcovnikov-Song/count-code"
-Repository = "https://github.com/Marcovnikov-Song/count-code"
-Issues = "https://github.com/Marcovnikov-Song/count-code/issues"
+Homepage = "https://github.com/Markovnikov-Song/count-code"
+Repository = "https://github.com/Markovnikov-Song/count-code"
+Issues = "https://github.com/Markovnikov-Song/count-code/issues"
 
 [project.scripts]
 count-code = "count_code_tool.cli:main"
