@@ -33,6 +33,7 @@ def _progress(count: int) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
+    _configure_console_encoding()
     parser = build_parser()
     args = parser.parse_args(argv)
 
@@ -68,6 +69,12 @@ def main(argv: list[str] | None = None) -> int:
             os.startfile(charts_dir)
 
     return 0
+
+
+def _configure_console_encoding() -> None:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
 
 
 def _scan(target_path: Path, args: argparse.Namespace):
