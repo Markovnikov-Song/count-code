@@ -1,0 +1,40 @@
+[project]
+name = "count-code"
+version = "0.1.0"
+description = "中文友好的 cloc 可视化代码量报告工具。"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Marcovnikov-Song", email = "41100561@qq.com" },
+]
+keywords = ["cloc", "code-analysis", "lines-of-code", "visualization", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "matplotlib>=3.8",
+]
+
+[project.urls]
+Homepage = "https://github.com/Marcovnikov-Song/count-code"
+Repository = "https://github.com/Marcovnikov-Song/count-code"
+Issues = "https://github.com/Marcovnikov-Song/count-code/issues"
+
+[project.scripts]
+count-code = "count_code_tool.cli:main"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
